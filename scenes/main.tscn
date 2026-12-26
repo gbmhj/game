@@ -1,0 +1,18 @@
+[gd_scene load_steps=6 format=3]
+
+[ext_resource type="Script" path="res://scripts/main.gd" id="1_main"]
+[ext_resource type="PackedScene" path="res://scenes/level.tscn" id="2_level"]
+[ext_resource type="PackedScene" path="res://scenes/editor.tscn" id="3_editor"]
+[ext_resource type="PackedScene" path="res://scenes/hud.tscn" id="4_hud"]
+[ext_resource type="PackedScene" path="res://scenes/title.tscn" id="5_title"]
+
+[node name="JumpGame" type="Node2D"]
+script = ExtResource("1_main")
+
+[node name="Level" parent="." instance=ExtResource("2_level")]
+
+[node name="Editor" parent="." instance=ExtResource("3_editor")]
+
+[node name="HUD" parent="." instance=ExtResource("4_hud")]
+
+[node name="TitleScreen" parent="." instance=ExtResource("5_title")]
